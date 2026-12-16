@@ -1,41 +1,39 @@
-# Prerequisites
-*.d
-
-# Compiled Object files
-*.slo
-*.lo
+# === Build Artifacts ===
+clean.sh
+Backend/build/
+build/
+bin/
 *.o
-*.obj
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
+*.a
 *.so
 *.dylib
-*.dll
+tralo_exchange
 
-# Fortran module files
-*.mod
-*.smod
+# === Python ===
+.venv/
+env/
+venv/
+__pycache__/
+*.pyc
+*.pyo
 
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
+# === IDE & Project Tools ===
+.vscode/
+.idea/
+.cache/
+.gemini/
+compile_commands.json
+.cmake/
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Makefile
+cmake_install.cmake
 
-# Executables
-*.exe
-*.out
-*.app
+# === System Files ===
+.DS_Store
+Thumbs.db
 
-# debug information files
-*.dwo
+# === Logs ===
+*.log
+Backend/logs/
